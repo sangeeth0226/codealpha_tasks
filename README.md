@@ -1,0 +1,21 @@
+# CodeAlpha Data Analytics Internship Tasks
+
+**Intern:** Mari Sangeeth S  
+**Student ID:** `CA/DF1/450470`  
+**Duration:** Dec 10, 2026 – Jan 10, 2027  
+
+This repository contains the completed tasks and deliverables for my **CodeAlpha Data Analytics Internship**.
+
+---
+
+## Completed Tasks
+
+| Task | Folder | Tools Used | Status |
+| :--- | :--- | :--- | :--- |
+| **Task 2: Exploratory Data Analysis (EDA)** | [`Task2_EDA`](./Task2_EDA) | MySQL 8.0, SQL, CSV | Completed |
+| **Task 3: Data Visualization** | `Task3_Data_Visualization` | Microsoft Excel | Upcoming |
+
+---
+
+## Repository Structure
+* `Task2_EDA/` — SQL database setup, cleaning scripts, EDA queries, cleaned dataset (`clean_data.csv`), and output screenshots analyzing AI Job Impact & Automation Risk across 60 job roles and 11 industries.

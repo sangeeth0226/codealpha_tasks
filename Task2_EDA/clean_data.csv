@@ -1,0 +1,64 @@
+﻿"Clean_Data — 60 Unique Roles x 19 Columns (Ready for PivotTables, Filters & Formulas)",,,,,,,,,,,,,,,,,,
+"Includes Education, Experience, Region, AI Adoption %, Remote %, Openings (2024 vs 2027), Net Change & Growth %",,,,,,,,,,,,,,,,,,
+,,,0,,,,,,,,,,,,,,,
+role_id,job_title,industry,Column1,year,education_level,experience_band,automation_risk_pct,risk_tier,ai_impact_level,ai_tool_adoption_pct,remote_work_pct,median_salary_usd,openings_2024,projected_openings_2027,net_job_change,job_growth_pct,status,data_cleaning_note
+R-01,Data Entry Clerk,Admin,Asia-Pacific,2024,High School / Diploma,Entry (0-2 yrs),84,High Risk (60%+),High,68,20,"$36,000","2,699","1,870",-829,-30.7,Decreasing,Original
+R-02,Junior QA Tester,IT,UK,2025,Bachelor's,Entry (0-2 yrs),59,Moderate Risk (30-59%),High,58,65,"$62,000","14,202","10,690","-3,512",-24.7,Decreasing,Original
+R-03,AI Prompt Specialist,IT,Europe,2026,Bachelor's,Mid (3-5 yrs),18,Low Risk (<30%),High,89,85,"$96,000","10,044","13,030","2,986",29.7,Increasing,Original
+R-04,Customer Support Rep,Retail,India,2027,High School / Diploma,Entry (0-2 yrs),73,High Risk (60%+),High,60,55,"$41,000","17,590","13,670","-3,920",-22.3,Decreasing,Original
+R-05,Data Analyst,Finance,North America,2024,Bachelor's,Mid (3-5 yrs),34,Moderate Risk (30-59%),Moderate,85,70,"$79,000","9,605","12,160","2,555",26.6,Increasing,Original
+R-06,Nurse Practitioner,Healthcare,Asia-Pacific,2025,Master's,Senior (6+ yrs),14,Low Risk (<30%),Low,95,15,"$1,18,000","7,429","9,840","2,411",32.5,Increasing,Original
+R-07,Payroll Specialist,Finance,UK,2026,Bachelor's,Mid (3-5 yrs),67,High Risk (60%+),High,62,50,"$54,000","8,767","6,470","-2,297",-26.2,Decreasing,Original
+R-08,Electrician,Construction,Europe,2027,Trade / Diploma,Mid (3-5 yrs),11,Low Risk (<30%),Low,95,0,"$64,000","5,017","6,710","1,693",33.7,Increasing,Original
+R-09,Content Copywriter,Media,India,2024,Bachelor's,Entry (0-2 yrs),63,High Risk (60%+),High,81,80,"$52,000","3,975","3,100",-875,-22,Decreasing,Original
+R-10,Cybersecurity Analyst,IT,North America,2025,Bachelor's,Mid (3-5 yrs),19,Low Risk (<30%),Moderate,88,75,"$1,12,000","13,935","18,390","4,455",32,Increasing,Original
+R-11,Bookkeeper,Admin,Asia-Pacific,2026,Associate / Diploma,Entry (0-2 yrs),68,High Risk (60%+),High,69,45,"$45,000","13,966","10,000","-3,966",-28.4,Decreasing,Imputed Risk (Status Median)
+R-12,Supply Chain Planner,Logistics,UK,2027,Bachelor's,Mid (3-5 yrs),29,Low Risk (<30%),Moderate,90,40,"$84,000","4,469","5,160",691,15.5,Increasing,Original
+R-13,Telemarketer,Sales,Europe,2024,High School / Diploma,Entry (0-2 yrs),86,High Risk (60%+),High,57,60,"$34,000","16,698","9,900","-6,798",-40.7,Decreasing,Original
+R-14,Cloud DevOps Engineer,IT,India,2025,Bachelor's,Senior (6+ yrs),21,Low Risk (<30%),High,95,90,"$1,24,000","13,712","16,620","2,908",21.2,Increasing,Original
+R-15,Physical Therapist,Healthcare,North America,2026,Doctorate / Master's,Mid (3-5 yrs),9,Low Risk (<30%),Low,89,10,"$96,000","14,567","17,370","2,803",19.2,Increasing,Original
+R-16,Basic Video Editor,Media,Asia-Pacific,2027,Associate / Diploma,Entry (0-2 yrs),64,High Risk (60%+),High,76,75,"$48,000","4,383","3,470",-913,-20.8,Decreasing,Original
+R-17,Financial Risk Analyst,Finance,UK,2024,Master's,Mid (3-5 yrs),27,Low Risk (<30%),Moderate,78,65,"$98,000","16,997","21,710","4,713",27.7,Increasing,Original
+R-18,Warehouse Coordinator,Logistics,Europe,2025,High School / Diploma,Mid (3-5 yrs),48,Moderate Risk (30-59%),Moderate,73,10,"$51,000","8,544","7,140","-1,404",-16.4,Decreasing,Original
+R-19,AI Solutions Architect,IT,India,2026,Master's,Senior (6+ yrs),15,Low Risk (<30%),High,95,85,"$1,42,000","8,511","10,490","1,979",23.3,Increasing,Original
+R-20,Medical Lab Technician,Healthcare,North America,2027,Associate / Diploma,Entry (0-2 yrs),31,Moderate Risk (30-59%),Moderate,88,5,"$63,000","14,720","18,210","3,490",23.7,Increasing,Original
+R-21,Telemarketing Agent,Sales,Asia-Pacific,2024,High School / Diploma,Entry (0-2 yrs),88,High Risk (60%+),High,63,60,"$33,000","15,189","11,430","-3,759",-24.7,Decreasing,Original
+R-22,Solar Technician,Construction,UK,2025,Trade / Diploma,Entry (0-2 yrs),12,Low Risk (<30%),Low,83,0,"$68,000","4,558","5,920","1,362",29.9,Increasing,Original
+R-23,Junior Accountant,Finance,Europe,2026,Bachelor's,Entry (0-2 yrs),60,High Risk (60%+),High,68,50,"$56,000","5,855","4,550","-1,305",-22.3,Decreasing,Original
+R-24,Product Data Analyst,IT,India,2027,Bachelor's,Mid (3-5 yrs),25,Low Risk (<30%),Moderate,95,80,"$1,04,000","14,316","16,610","2,294",16,Increasing,Original
+R-25,HR Onboarding Coordinator,Admin,North America,2024,Bachelor's,Entry (0-2 yrs),55,Moderate Risk (30-59%),Moderate,62,60,"$53,000","8,585","6,820","-1,765",-20.6,Decreasing,Original
+R-26,Machine Learning Engineer,IT,Asia-Pacific,2025,Master's,Senior (6+ yrs),14,Low Risk (<30%),High,95,85,"$1,48,000","12,429","16,320","3,891",31.3,Increasing,Original
+R-27,Retail Cashier,Retail,UK,2026,High School / Diploma,Entry (0-2 yrs),81,High Risk (60%+),High,70,0,"$32,000","10,698","7,300","-3,398",-31.8,Decreasing,Original
+R-28,E-commerce Merchandiser,Retail,Europe,2027,Bachelor's,Mid (3-5 yrs),36,Moderate Risk (30-59%),Moderate,80,70,"$52,000","10,500","11,760","1,260",12,Increasing,Imputed Salary (Group Median)
+R-29,Legal Paralegal,Legal,India,2024,Associate / Diploma,Mid (3-5 yrs),57,Moderate Risk (30-59%),High,64,45,"$61,000","17,710","14,060","-3,650",-20.6,Decreasing,Original
+R-30,AI Ethics & Compliance Officer,Legal,North America,2025,Master's,Senior (6+ yrs),17,Low Risk (<30%),High,85,65,"$1,28,000","4,805","5,750",945,19.7,Increasing,Original
+R-31,Graphic Designer (Template),Media,Asia-Pacific,2026,Bachelor's,Entry (0-2 yrs),61,High Risk (60%+),High,78,75,"$50,000","15,575","12,360","-3,215",-20.6,Decreasing,Original
+R-32,UX Researcher,IT,UK,2027,Master's,Mid (3-5 yrs),22,Low Risk (<30%),Moderate,91,70,"$1,06,000","5,927","7,380","1,453",24.5,Increasing,Original
+R-33,Bank Teller,Finance,Europe,2024,High School / Diploma,Entry (0-2 yrs),79,High Risk (60%+),High,68,5,"$38,000","17,934","12,820","-5,114",-28.5,Decreasing,Original
+R-34,Wealth Management Advisor,Finance,India,2025,Bachelor's,Senior (6+ yrs),20,Low Risk (<30%),Low,88,50,"$1,32,000","12,360","14,540","2,180",17.6,Increasing,Original
+R-35,Fleet Route Dispatcher,Logistics,North America,2026,Associate / Diploma,Mid (3-5 yrs),53,Moderate Risk (30-59%),Moderate,80,35,"$55,000","2,983","2,310",-673,-22.6,Decreasing,Original
+R-36,Automation Robotics Tech,Manufacturing,Asia-Pacific,2027,Trade / Diploma,Mid (3-5 yrs),16,Low Risk (<30%),High,93,10,"$76,000","2,712","3,210",498,18.4,Increasing,Original
+R-37,Assembly Line Inspector,Manufacturing,UK,2024,High School / Diploma,Entry (0-2 yrs),74,High Risk (60%+),High,72,0,"$42,000","16,959","11,700","-5,259",-31,Decreasing,Original
+R-38,Industrial Safety Engineer,Manufacturing,Europe,2025,Bachelor's,Senior (6+ yrs),18,Low Risk (<30%),Low,89,25,"$99,000","3,758","4,590",832,22.1,Increasing,Original
+R-39,Social Media Moderator,Media,India,2026,High School / Diploma,Entry (0-2 yrs),77,High Risk (60%+),High,54,85,"$40,000","12,686","9,240","-3,446",-27.2,Decreasing,Original
+R-40,Brand Strategy Lead,Media,North America,2027,Bachelor's,Senior (6+ yrs),23,Low Risk (<30%),Moderate,82,65,"$1,14,000","11,788","13,680","1,892",16.1,Increasing,Original
+R-41,Claims Processing Clerk,Finance,Asia-Pacific,2024,High School / Diploma,Entry (0-2 yrs),75,High Risk (60%+),High,63,55,"$43,000","7,353","5,040","-2,313",-31.5,Decreasing,Original
+R-42,Clinical Data Manager,Healthcare,UK,2025,Master's,Senior (6+ yrs),20,Low Risk (<30%),Moderate,86,70,"$1,10,000","16,464","21,630","5,166",31.4,Increasing,Imputed Risk (Status Median)
+R-43,Medical Transcriptionist,Healthcare,Europe,2026,Associate / Diploma,Entry (0-2 yrs),83,High Risk (60%+),High,61,80,"$39,000","5,587","3,870","-1,717",-30.7,Decreasing,Original
+R-44,HVAC Field Technician,Construction,India,2027,Trade / Diploma,Mid (3-5 yrs),13,Low Risk (<30%),Low,91,0,"$66,000","13,243","15,580","2,337",17.6,Increasing,Original
+R-45,B2B Enterprise Account Exec,Sales,North America,2024,Bachelor's,Senior (6+ yrs),21,Low Risk (<30%),Low,94,60,"$1,35,000","3,343","3,950",607,18.2,Increasing,Original
+R-46,Sales Operations Analyst,Sales,Asia-Pacific,2025,Bachelor's,Mid (3-5 yrs),38,Moderate Risk (30-59%),Moderate,78,75,"$82,000","8,857","10,610","1,753",19.8,Increasing,Original
+R-47,Receptionist / Front Desk,Admin,UK,2026,High School / Diploma,Entry (0-2 yrs),72,High Risk (60%+),High,63,10,"$35,000","8,981","6,190","-2,791",-31.1,Decreasing,Original
+R-48,Executive Operations Manager,Admin,Europe,2027,Master's,Senior (6+ yrs),24,Low Risk (<30%),Moderate,89,45,"$1,16,000","15,591","18,950","3,359",21.5,Increasing,Original
+R-49,Technical Support Tier 1,IT,India,2024,Associate / Diploma,Entry (0-2 yrs),68,High Risk (60%+),High,61,75,"$47,000","3,555","2,560",-995,-28,Decreasing,Original
+R-50,Site Reliability Engineer,IT,North America,2025,Bachelor's,Senior (6+ yrs),17,Low Risk (<30%),High,94,85,"$1,38,000","11,012","13,570","2,558",23.2,Increasing,Original
+R-51,Inventory Audit Clerk,Logistics,Asia-Pacific,2026,High School / Diploma,Entry (0-2 yrs),70,High Risk (60%+),High,71,15,"$41,000","4,214","3,190","-1,024",-24.3,Decreasing,Original
+R-52,Cold Chain Logistics Lead,Logistics,UK,2027,Bachelor's,Senior (6+ yrs),22,Low Risk (<30%),Low,81,30,"$94,000","9,499","11,020","1,521",16,Increasing,Original
+R-53,Contract Review Associate,Legal,Europe,2024,Bachelor's,Entry (0-2 yrs),65,High Risk (60%+),High,68,60,"$64,000","14,530","10,140","-4,390",-30.2,Decreasing,Original
+R-54,IP & Patent Counsel,Legal,India,2025,Doctorate / Master's,Senior (6+ yrs),16,Low Risk (<30%),Low,95,50,"$1,56,000","4,065","4,960",895,22,Increasing,Original
+R-55,Store Visual Merchandiser,Retail,North America,2026,Associate / Diploma,Mid (3-5 yrs),41,Moderate Risk (30-59%),Moderate,73,15,"$52,000","6,151","4,960","-1,191",-19.4,Decreasing,Original
+R-56,Omnichannel CX Director,Retail,Asia-Pacific,2027,Master's,Senior (6+ yrs),19,Low Risk (<30%),Moderate,95,60,"$1,26,000","1,583","2,050",467,29.5,Increasing,Original
+R-57,Junior Market Researcher,Sales,UK,2024,Bachelor's,Entry (0-2 yrs),56,Moderate Risk (30-59%),High,78,70,"$54,000","5,834","4,600","-1,234",-21.2,Decreasing,Original
+R-58,AI Training Data Curator,IT,Europe,2025,Bachelor's,Entry (0-2 yrs),26,Low Risk (<30%),High,71,90,"$74,000","9,375","11,580","2,205",23.5,Increasing,Original
+R-59,CNC Machine Programmer,Manufacturing,India,2026,Trade / Diploma,Mid (3-5 yrs),32,Moderate Risk (30-59%),Moderate,82,10,"$71,000","14,767","17,370","2,603",17.6,Increasing,Original
+R-60,Order Entry Specialist,Retail,North America,2027,High School / Diploma,Entry (0-2 yrs),80,High Risk (60%+),High,63,50,"$37,000","5,685","4,010","-1,675",-29.5,Decreasing,Original

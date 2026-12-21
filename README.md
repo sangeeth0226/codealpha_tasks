@@ -13,7 +13,7 @@ This repository contains the completed tasks and deliverables for my **CodeAlpha
 | Task | Folder | Tools Used | Status |
 | :--- | :--- | :--- | :--- |
 | **Task 2: Exploratory Data Analysis (EDA)** | [`Task2_EDA`](./Task2_EDA) | MySQL 8.0, SQL, CSV | Completed |
-| **Task 3: Data Visualization** | `Task3_Data_Visualization` | Microsoft Excel | Upcoming |
+| **Task 3: Data Visualization** | `Task3_Data_Visualization` | Power BI | Upcoming |
 
 ---
 

@@ -20,5 +20,4 @@ This repository contains the completed tasks and deliverables for my **CodeAlpha
 
 ## Repository Structure
 * `Task2_EDA/` — SQL database setup, cleaning scripts, EDA queries, cleaned dataset (`clean_data.csv`), and output screenshots analyzing AI Job Impact & Automation Risk across 60 job roles and 11 industries.
-* 
 - `Task3_Data_Visualization/` — Interactive 2-page Power BI dashboard (`EDA AI Impact.pbix`), 2-page PDF export (`EDA AI Impact_3.pdf`), dashboard screenshots (`overview.png`, `role_analysis.png`), and insights documentation (`README.md`) analyzing AI Job Impact & Automation Risk (2024–2027).
